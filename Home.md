@@ -11,7 +11,8 @@ Welcome to the FreebiesforNewbies wiki!
 
 <!-- SPRINT SHIELDS -->
 <a href="#sprint-top">![Sprints][sprints-shield]</a>
-
+<a href="#sprint-top">![Sprints][sprints-shield]</a>
+<a href="#sprint-top">![Sprints][sprints-shield]</a>
 <a name="sprint-top"></a>
 ## Sprints
 
@@ -83,13 +84,3 @@ Supervisor:
 [sprint6-shield]: https://img.shields.io/badge/6-green
 [sprint7-shield]: https://img.shields.io/badge/7-green
 [sprint8-shield]: https://img.shields.io/badge/8-green
-
-[sprints-url]: "#sprint-top"
-[sprint1-url]: "#sprint-1"
-[sprint2-url]: "#sprint-2"
-[sprint3-url]: "#sprint-3"
-[sprint4-url]: "#sprint-4"
-[sprint5-url]: "#sprint-5"
-[sprint6-url]: "#sprint-6"
-[sprint7-url]: "#sprint-7"
-[sprint8-url]: "#sprint-8"
