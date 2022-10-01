@@ -19,26 +19,46 @@ Welcome to the FreebiesforNewbies wiki!
 <a href="#sprint-6">![Sprint6][sprint6-shield]</a>
 
 <a name="sprint-top"></a>
-## Sprints
+## Sprint Agenda
 
 <a name="sprint-6"></a>
 ### Sprint6: 26-Sep-23 to 30-Sep-23
+* Prepare presentation slides for the workshop individually.
+* Review each other’s presentation topics and finalize the slide.
+* Make the changes to GitHub repo (Organizing files and folders).
+* Make changes to the GitHub Wiki.
 
 <a name="sprint-5"></a>
 ### Sprint5: 19-Sep-23 to 23-Sep-23
+* UI/UX Design layouts for Home and Event pages.
+* Learning new concepts in Android Studio like Intents, Recycler Views etc.,
+* Schema or Entity Relationship Diagram
 
 <a name="sprint-4"></a>
 ### Sprint4: 12-Sep-23 to 16-Sep-23
+* Schema Diagram finalization
+* Create a Home page layout.
+* Complete backend code for Login and Registration pages.
+* Login authentication and storing user registration details in database.
+* Display a successful user login Demo to Client 
 
 <a name="sprint-3"></a>
 ### Sprint3: 5-Sep-23 to 9-Sep-23
+* UI/UX Design layouts for login and registration pages.
+* Backend java code for those two layouts.
+* Schema or Entity Relationship Diagram
 
 <a name="sprint-2"></a>
 ### Sprint2: 29-Aug-23 to 2-Sep-23
+* Get project ideas from each team member.
+* Discusses each other’s project ideas.
+* Finalize a project for the GDP1.
 
 <a name="sprint-1"></a>
 ### Sprint1: 22-Aug-23 to 26-Aug-23
-
+* Get project ideas from each team member.
+* Discusses each other’s project ideas.
+* Finalize a project for the GDP1.
 
 <p align="right">(<a href="#wiki-top">back to top</a>)</p>
 
