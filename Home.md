@@ -11,8 +11,13 @@ Welcome to the FreebiesforNewbies wiki!
 
 <!-- SPRINT SHIELDS -->
 <a href="#sprint-top">![Sprints][sprints-shield]</a>
-<a href="#sprint-top">![Sprints][sprints-shield]</a>
-<a href="#sprint-top">![Sprints][sprints-shield]</a>
+<a href="#sprint-1">![Sprint1][sprint1-shield]</a>
+<a href="#sprint-2">![Sprint2][sprint2-shield]</a>
+<a href="#sprint-3">![Sprint3][sprint3-shield]</a>
+<a href="#sprint-4">![Sprint4][sprint4-shield]</a>
+<a href="#sprint-5">![Sprint5][sprint5-shield]</a>
+<a href="#sprint-6">![Sprint6][sprint6-shield]</a>
+
 <a name="sprint-top"></a>
 ## Sprints
 
