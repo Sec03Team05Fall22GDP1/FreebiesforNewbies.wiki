@@ -10,7 +10,7 @@ Welcome to the FreebiesforNewbies wiki!
 [![ProjectBoardView][projectboardview-shield]][projectboardview-url]
 
 <!-- SPRINT SHIELDS -->
-[![Sprints][sprints-shield]][sprints-url]
+<a href="#sprint-top">![Sprints][sprints-shield]</a>
 
 <a name="sprint-top"></a>
 ## Sprints
