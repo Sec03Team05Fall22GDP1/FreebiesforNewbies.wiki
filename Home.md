@@ -34,6 +34,11 @@ Welcome to the FreebiesforNewbies wiki!
 * Learning new concepts in Android Studio like Intents, Recycler Views etc.,
 * Schema or Entity Relationship Diagram
 
+| **Action Item**                                                           | **Assigned To**                                                  | **Due Date**       |
+| ------------------------------------------------------------------------- | ---------------------------------------------------------------- | ------------------ |
+| Learning new concepts in Android Studio like intents, RecyclerViews etc., | Jaichand Mulakalapalli,Adithya Krishna Raavi, Manoj Kumar Gude | September 22, 2022 |
+| Entity Relationship Diagram/Schema Diagram | Saibabu Devarapalli, Harish Chowdary Bala | September 22, 2022 |
+
 <a name="sprint-4"></a>
 ### Sprint4: 12-Sep-23 to 16-Sep-23
 * Schema Diagram finalization
@@ -42,11 +47,23 @@ Welcome to the FreebiesforNewbies wiki!
 * Login authentication and storing user registration details in database.
 * Display a successful user login Demo to Client 
 
+| **Action Item**                                     | **Assigned To**                                                   | **Due Date**       |
+| --------------------------------------------------- | ----------------------------------------------------------------- | ------------------ |
+| UI Design (Login, Registration & Home page)         | Adithya Krishna Raavi, Manoj Kumar Gude                           | September 15, 2022 |
+| Java backend code (Login, Registration & Home page) | Saibabu Devarapalli, Jaichand Mulakalapalli                       | September 15, 2022 |
+| Firebase Setup and implementation                   | Saibabu Devarapalli, Harish Chowdary Bala, Jaichand Mulakalapalli | September 15, 2022 |
+
 <a name="sprint-3"></a>
 ### Sprint3: 5-Sep-23 to 9-Sep-23
 * UI/UX Design layouts for login and registration pages.
 * Backend java code for those two layouts.
 * Schema or Entity Relationship Diagram
+
+| **Action Item**                | **Assigned To**                           | **Due Date**       |
+| ------------------------------ | ----------------------------------------- | ------------------ |
+| UI Design Layouts              | Adithya Krishna Raavi, Manoj Kumar Gude   | September 08, 2022 |
+| GitHub usage in Android studio | Jaichand Mulakalapalli                    | September 07, 2022 |
+| Entity Relationship Diagram    | Saibabu Devarapalli, Harish Chowdary Bala | September 08, 2022 |
 
 <a name="sprint-2"></a>
 ### Sprint2: 29-Aug-23 to 2-Sep-23
@@ -54,11 +71,21 @@ Welcome to the FreebiesforNewbies wiki!
 * Discusses each other’s project ideas.
 * Finalize a project for the GDP1.
 
+| **Action Item**               | **Assigned To**                           | **Due Date**       |
+| ----------------------------- | ----------------------------------------- | ------------------ |
+| UI/UX Design specification    | Adithya Krishna Raavi, Manoj Kumar Gude   | September 01, 2022 |
+| Backend specifications        | Saibabu Devarapalli, Harish Chowdary Bala | September 01, 2022 |
+| Project Presentation Document | Jaichand Mulakalapalli                    | September 01, 2022 |
+
 <a name="sprint-1"></a>
 ### Sprint1: 22-Aug-23 to 26-Aug-23
 * Get project ideas from each team member.
 * Discusses each other’s project ideas.
 * Finalize a project for the GDP1.
+
+| **Action Item**     | **Assigned To** | **Due Date**    |
+| ------------------- | --------------- | --------------- |
+| Proposing new ideas | All             | August 25, 2022 |
 
 <p align="right">(<a href="#wiki-top">back to top</a>)</p>
 
