@@ -84,7 +84,7 @@ Supervisor:
 [sprint7-shield]: https://img.shields.io/badge/7-green
 [sprint8-shield]: https://img.shields.io/badge/8-green
 
-[sprints-url]: href="#sprint-top"
+[sprints-url]: "#sprint-top"
 [sprint1-url]: "#sprint-1"
 [sprint2-url]: "#sprint-2"
 [sprint3-url]: "#sprint-3"
