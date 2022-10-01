@@ -1,5 +1,52 @@
 Welcome to the FreebiesforNewbies wiki!
 
+<a name="wiki-top"></a>
+
+<!-- PROJECT SHIELDS -->
+[![Contributors][contributors-shield]][contributors-url]
+[![Supervisors][supervisors-shield]][supervisors-url]
+[![Issues][issues-shield]][issues-url]
+[![PullRequest][pullrequest-shield]][pullrequest-url]
+[![ProjectBoardView][projectboardview-shield]][projectboardview-url]
+
+<!-- SPRINT SHIELDS -->
+[![Sprints][sprints-shield]][sprints-url]
+
+<a name="sprint-top"></a>
+## Sprints
+
+<a name="sprint-6"></a>
+### Sprint6: 26-Sep-23 to 30-Sep-23
+
+<a name="sprint-5"></a>
+### Sprint5: 19-Sep-23 to 23-Sep-23
+
+<a name="sprint-4"></a>
+### Sprint4: 12-Sep-23 to 16-Sep-23
+
+<a name="sprint-3"></a>
+### Sprint3: 5-Sep-23 to 9-Sep-23
+
+<a name="sprint-2"></a>
+### Sprint2: 29-Aug-23 to 2-Sep-23
+
+<a name="sprint-1"></a>
+### Sprint1: 22-Aug-23 to 26-Aug-23
+
+
+<p align="right">(<a href="#wiki-top">back to top</a>)</p>
+
+<!-- ABOUT THE PROJECT -->
+## About The Project
+
+This app helps International Students to register themselves as users or local guides and get access to all the events(cultural, sports and food) that are free of cost, find nearby free stuff.
+Helps users to find below in their locality.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<!-- CONTACT INFO -->
+## Contact Info of Collaborators
+
 Collaborators:
 * [Jaichand Mulakalapalli](https://github.com/jaichandm)
 * [Adithya Krishna Raavi](https://github.com/Adithyakrishna9)
@@ -8,5 +55,41 @@ Collaborators:
 * [Harish Chowdary Bala](https://github.com/Harish6600)
 
 Supervisor:
-* [Chandra Mouli](https://github.com/cm2kotteti)
-* [kevin harris](https://github.com/kcharris)
+* [Dr. Chandra Mouli](https://github.com/cm2kotteti)
+
+<p align="right">(<a href="#wiki-top">back to top</a>)</p>
+
+
+<!-- MARKDOWN LINKS & IMAGES -->
+
+[contributors-shield]: https://img.shields.io/badge/Contributors-5-brightgreen
+[contributors-url]: https://github.com/Sec03Team05Fall22GDP1/FreebiesforNewbies/graphs/contributors
+[supervisors-shield]: https://img.shields.io/badge/Supervisors-1-yellowgreen
+[supervisors-url]: https://github.com/Sec03Team05Fall22GDP1/FreebiesforNewbies/collaborators
+[issues-shield]: https://img.shields.io/badge/Issues-0-red
+[issues-url]: https://github.com/Sec03Team05Fall22GDP1/FreebiesforNewbies/issues
+[pullrequest-shield]: https://img.shields.io/badge/Pull%20Requests-0-orange
+[pullrequest-url]: https://github.com/Sec03Team05Fall22GDP1/FreebiesforNewbies/pulls
+[projectboardview-shield]: https://img.shields.io/badge/Project%20BoardView-green
+[projectboardview-url]: https://github.com/orgs/Sec03Team05Fall22GDP1/projects/1/views/2
+
+
+[sprints-shield]: https://img.shields.io/badge/Sprints-brightgreen
+[sprint1-shield]: https://img.shields.io/badge/1-green
+[sprint2-shield]: https://img.shields.io/badge/2-green
+[sprint3-shield]: https://img.shields.io/badge/3-green
+[sprint4-shield]: https://img.shields.io/badge/4-green
+[sprint5-shield]: https://img.shields.io/badge/5-green
+[sprint6-shield]: https://img.shields.io/badge/6-green
+[sprint7-shield]: https://img.shields.io/badge/7-green
+[sprint8-shield]: https://img.shields.io/badge/8-green
+
+[sprints-url]: href="#sprint-top"
+[sprint1-url]: "#sprint-1"
+[sprint2-url]: "#sprint-2"
+[sprint3-url]: "#sprint-3"
+[sprint4-url]: "#sprint-4"
+[sprint5-url]: "#sprint-5"
+[sprint6-url]: "#sprint-6"
+[sprint7-url]: "#sprint-7"
+[sprint8-url]: "#sprint-8"
