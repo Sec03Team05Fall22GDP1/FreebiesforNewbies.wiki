@@ -27,7 +27,7 @@ Welcome to the FreebiesforNewbies wiki!
 <a name="sprint-8"></a>
 ### Sprint8: 10-Oct-22 to 14-Oct-22
 * To write Backend code for Event page and create event page.
-* Designed Layout for Event page and Create Event page.
+* Design Layout for Event page and Create Event page.
 * Created events object in database.
 
 
