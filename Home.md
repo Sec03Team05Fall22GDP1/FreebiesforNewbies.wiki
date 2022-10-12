@@ -21,6 +21,13 @@ Welcome to the FreebiesforNewbies wiki!
 <a name="sprint-top"></a>
 ## Sprint Agenda
 
+<a name="sprint-7"></a>
+### Sprint5: 3-Oct-22 to 7-Oct22
+* Backend Code for Home and login pages.
+* Prepared presentation slides for the Midterm individually.
+* Review each other’s presentation topics and finalize the slide.
+* authentication handling with back4app
+
 <a name="sprint-6"></a>
 ### Sprint6: 26-Sep-22 to 30-Sep-22
 * Prepare presentation slides for the workshop individually.
