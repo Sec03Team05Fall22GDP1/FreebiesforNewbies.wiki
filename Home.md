@@ -26,8 +26,9 @@ Welcome to the FreebiesforNewbies wiki!
 
 <a name="sprint-8"></a>
 ### Sprint5: 10-Oct-22 to 14-Oct-22
-* To write Backend code for Event page and create event page
-* Designed Layout for Event page and Create Event page
+* To write Backend code for Event page and create event page.
+* Designed Layout for Event page and Create Event page.
+
 
 
 | **Action Item**                                                           | **Assigned To**                                                  | **Due Date**       |
