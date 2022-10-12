@@ -22,14 +22,14 @@ Welcome to the FreebiesforNewbies wiki!
 ## Sprint Agenda
 
 <a name="sprint-6"></a>
-### Sprint6: 26-Sep-23 to 30-Sep-23
+### Sprint6: 26-Sep-22 to 30-Sep-22
 * Prepare presentation slides for the workshop individually.
 * Review each other’s presentation topics and finalize the slide.
 * Make the changes to GitHub repo (Organizing files and folders).
 * Make changes to the GitHub Wiki.
 
 <a name="sprint-5"></a>
-### Sprint5: 19-Sep-23 to 23-Sep-23
+### Sprint5: 19-Sep-22 to 23-Sep-22
 * UI/UX Design layouts for Home and Event pages.
 * Learning new concepts in Android Studio like Intents, Recycler Views etc.,
 * Schema or Entity Relationship Diagram
@@ -40,7 +40,7 @@ Welcome to the FreebiesforNewbies wiki!
 | Entity Relationship Diagram/Schema Diagram | Saibabu Devarapalli, Harish Chowdary Bala | September 22, 2022 |
 
 <a name="sprint-4"></a>
-### Sprint4: 12-Sep-23 to 16-Sep-23
+### Sprint4: 12-Sep-22 to 16-Sep-22
 * Schema Diagram finalization
 * Create a Home page layout.
 * Complete backend code for Login and Registration pages.
@@ -54,7 +54,7 @@ Welcome to the FreebiesforNewbies wiki!
 | Firebase Setup and implementation                   | Saibabu Devarapalli, Harish Chowdary Bala, Jaichand Mulakalapalli | September 15, 2022 |
 
 <a name="sprint-3"></a>
-### Sprint3: 5-Sep-23 to 9-Sep-23
+### Sprint3: 5-Sep-22 to 9-Sep-22
 * UI/UX Design layouts for login and registration pages.
 * Backend java code for those two layouts.
 * Schema or Entity Relationship Diagram
@@ -66,7 +66,7 @@ Welcome to the FreebiesforNewbies wiki!
 | Entity Relationship Diagram    | Saibabu Devarapalli, Harish Chowdary Bala | September 08, 2022 |
 
 <a name="sprint-2"></a>
-### Sprint2: 29-Aug-23 to 2-Sep-23
+### Sprint2: 29-Aug-22 to 2-Sep-22
 * Get project ideas from each team member.
 * Discusses each other’s project ideas.
 * Finalize a project for the GDP1.
@@ -78,7 +78,7 @@ Welcome to the FreebiesforNewbies wiki!
 | Project Presentation Document | Jaichand Mulakalapalli                    | September 01, 2022 |
 
 <a name="sprint-1"></a>
-### Sprint1: 22-Aug-23 to 26-Aug-23
+### Sprint1: 22-Aug-22 to 26-Aug-22
 * Get project ideas from each team member.
 * Discusses each other’s project ideas.
 * Finalize a project for the GDP1.
