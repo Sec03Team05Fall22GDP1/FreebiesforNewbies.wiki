@@ -36,7 +36,7 @@ Welcome to the FreebiesforNewbies wiki!
 | ------------------------------------------------------------------------- | ---------------------------------------------------------------- | ------------------ |
 | Design UI part for Event page and Create Event page | Adithya Krishna Raavi, Manoj Kumar Gude | October 14, 2022 |
 | Backend code for Event page and create event page | Jaichand Mulakalapalli, Saibabu Devarapalli | October 14, 2022 |
-| How to create object in Database|  Harish Chowdary Bala | October 14, 2022 |
+| How to create Events object in Database|  Harish Chowdary Bala | October 14, 2022 |
 
 
 <a name="sprint-7"></a>
