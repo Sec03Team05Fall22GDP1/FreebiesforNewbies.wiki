@@ -30,8 +30,10 @@ Welcome to the FreebiesforNewbies wiki!
 
 | **Action Item**                                                           | **Assigned To**                                                  | **Due Date**       |
 | ------------------------------------------------------------------------- | ---------------------------------------------------------------- | ------------------ |
-| Learning new concepts in Android Studio like intents, RecyclerViews etc., | Jaichand Mulakalapalli,Adithya Krishna Raavi, Manoj Kumar Gude | October 14, 2022 |
-| Entity Relationship Diagram/Schema Diagram | Saibabu Devarapalli, Harish Chowdary Bala | October 14, 2022 |
+| Learning new concepts in Android Studio like intents, RecyclerViews etc., | Adithya Krishna Raavi, Manoj Kumar Gude | October 14, 2022 |
+| Backend code for Event page. | Jaichand Mulakalapalli, Saibabu Devarapalli | October 14, 2022 |
+| How to create object in Database|  Harish Chowdary Bala | October 14, 2022 |
+
 
 <a name="sprint-7"></a>
 ### Sprint7: 3-Oct-22 to 7-Oct22
