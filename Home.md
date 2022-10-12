@@ -17,6 +17,8 @@ Welcome to the FreebiesforNewbies wiki!
 <a href="#sprint-4">![Sprint4][sprint4-shield]</a>
 <a href="#sprint-5">![Sprint5][sprint5-shield]</a>
 <a href="#sprint-6">![Sprint6][sprint6-shield]</a>
+<a href="#sprint-7">![Sprint6][sprint6-shield]</a>
+<a href="#sprint-8">![Sprint6][sprint6-shield]</a>
 
 <a name="sprint-top"></a>
 ## Sprint Agenda
