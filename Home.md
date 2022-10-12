@@ -23,15 +23,17 @@ Welcome to the FreebiesforNewbies wiki!
 <a name="sprint-top"></a>
 ## Sprint Agenda
 
+
 <a name="sprint-8"></a>
 ### Sprint5: 10-Oct-22 to 14-Oct-22
-* To write Backend code for Event page
+* To write Backend code for Event page and create event page
+* Designed Layout for Event page and Create Event page
 
 
 | **Action Item**                                                           | **Assigned To**                                                  | **Due Date**       |
 | ------------------------------------------------------------------------- | ---------------------------------------------------------------- | ------------------ |
-| Learning new concepts in Android Studio like intents, RecyclerViews etc., | Adithya Krishna Raavi, Manoj Kumar Gude | October 14, 2022 |
-| Backend code for Event page. | Jaichand Mulakalapalli, Saibabu Devarapalli | October 14, 2022 |
+| Design UI part for Event page and Create Event page | Adithya Krishna Raavi, Manoj Kumar Gude | October 14, 2022 |
+| Backend code for Event page and create event page | Jaichand Mulakalapalli, Saibabu Devarapalli | October 14, 2022 |
 | How to create object in Database|  Harish Chowdary Bala | October 14, 2022 |
 
 
