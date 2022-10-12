@@ -23,6 +23,16 @@ Welcome to the FreebiesforNewbies wiki!
 <a name="sprint-top"></a>
 ## Sprint Agenda
 
+<a name="sprint-8"></a>
+### Sprint5: 10-Oct-22 to 14-Oct-22
+* To write Backend code for Event page
+
+
+| **Action Item**                                                           | **Assigned To**                                                  | **Due Date**       |
+| ------------------------------------------------------------------------- | ---------------------------------------------------------------- | ------------------ |
+| Learning new concepts in Android Studio like intents, RecyclerViews etc., | Jaichand Mulakalapalli,Adithya Krishna Raavi, Manoj Kumar Gude | October 14, 2022 |
+| Entity Relationship Diagram/Schema Diagram | Saibabu Devarapalli, Harish Chowdary Bala | October 14, 2022 |
+
 <a name="sprint-7"></a>
 ### Sprint7: 3-Oct-22 to 7-Oct22
 * Backend Code for Home and login pages.
