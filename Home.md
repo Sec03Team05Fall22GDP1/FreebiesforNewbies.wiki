@@ -22,7 +22,7 @@ Welcome to the FreebiesforNewbies wiki!
 ## Sprint Agenda
 
 <a name="sprint-7"></a>
-### Sprint5: 3-Oct-22 to 7-Oct22
+### Sprint7: 3-Oct-22 to 7-Oct22
 * Backend Code for Home and login pages.
 * Prepared presentation slides for the Midterm individually.
 * Review each other’s presentation topics and finalize the slide.
