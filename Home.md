@@ -19,10 +19,25 @@ Welcome to the FreebiesforNewbies wiki!
 <a href="#sprint-6">![Sprint6][sprint6-shield]</a>
 <a href="#sprint-7">![Sprint7][sprint7-shield]</a>
 <a href="#sprint-8">![Sprint8][sprint8-shield]</a>
+<a href="#sprint-9">![Sprint9][sprint9-shield]</a>
+
 
 <a name="sprint-top"></a>
 ## Sprint Agenda
 
+<a name="sprint-9"></a>
+### Sprint8: 17-Oct-22 to 21-Oct-22
+* Finish event and detail event page with all CRUD operations for Events.
+* Create 2 new activities View and Update activity to handle the CRUD operations
+* Add feature for admin to approve the event.
+
+
+
+| **Action Item**                                                           | **Assigned To**                                                  | **Due Date**       |
+| ------------------------------------------------------------------------- | ---------------------------------------------------------------- | ------------------ |
+| Add Date and Time Picker for Date fields in Event Home Activity. Create 2 new activities View and Update activity to handle the CRUD operations | Adithya Krishna Raavi, Manoj Kumar Gude | October 20, 2022 |
+| Backend code for Event page and create event page | Jaichand Mulakalapalli, Saibabu Devarapalli | October 20, 2022 |
+| Build Queries for backend developer to parse data from Back4App |  Harish Chowdary Bala | October 20, 2022 |
 
 <a name="sprint-8"></a>
 ### Sprint8: 10-Oct-22 to 14-Oct-22
@@ -161,3 +176,5 @@ Supervisor:
 [sprint6-shield]: https://img.shields.io/badge/6-green
 [sprint7-shield]: https://img.shields.io/badge/7-green
 [sprint8-shield]: https://img.shields.io/badge/8-green
+[sprint9-shield]: https://img.shields.io/badge/9-green
+
