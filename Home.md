@@ -26,7 +26,7 @@ Welcome to the FreebiesforNewbies wiki!
 ## Sprint Agenda
 
 <a name="sprint-9"></a>
-### Sprint8: 17-Oct-22 to 21-Oct-22
+### Sprint9: 17-Oct-22 to 28-Oct-22
 * Finish event and detail event page with all CRUD operations for Events.
 * Create 2 new activities View and Update activity to handle the CRUD operations
 * Add feature for admin to approve the event.
