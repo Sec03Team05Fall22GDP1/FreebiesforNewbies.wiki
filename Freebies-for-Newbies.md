@@ -1,4 +1,4 @@
-Welcome to the FreebiesforNewbies wiki!
+#Welcome to the Freebies for Newbies wiki!
 
 <a name="wiki-top"></a>
 
