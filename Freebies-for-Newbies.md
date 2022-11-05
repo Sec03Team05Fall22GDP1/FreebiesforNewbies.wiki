@@ -2,6 +2,8 @@
 
 <a name="wiki-top"></a>
 
+
+
 <!-- PROJECT SHIELDS -->
 [![Contributors][contributors-shield]][contributors-url]
 [![Supervisors][supervisors-shield]][supervisors-url]
@@ -21,6 +23,14 @@
 <a href="#sprint-8">![Sprint8][sprint8-shield]</a>
 <a href="#sprint-9">![Sprint9][sprint9-shield]</a>
 <a href="#sprint-10">![Sprint10][sprint10-shield]</a>
+
+<!-- ABOUT THE PROJECT -->
+## About The Project
+
+This app helps International Students to register themselves as users or local guides and get access to all the events(cultural, sports and food) that are free of cost, find nearby free stuff.
+Helps users to find below in their locality.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <a name="sprint-top"></a>
 ## Sprint Agenda
@@ -132,14 +142,6 @@
 | Proposing new ideas | All             | August 25, 2022 |
 
 <p align="right">(<a href="#wiki-top">back to top</a>)</p>
-
-<!-- ABOUT THE PROJECT -->
-## About The Project
-
-This app helps International Students to register themselves as users or local guides and get access to all the events(cultural, sports and food) that are free of cost, find nearby free stuff.
-Helps users to find below in their locality.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- CONTACT INFO -->
 ## Contact Info of Collaborators
