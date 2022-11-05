@@ -20,18 +20,22 @@
 <a href="#sprint-7">![Sprint7][sprint7-shield]</a>
 <a href="#sprint-8">![Sprint8][sprint8-shield]</a>
 <a href="#sprint-9">![Sprint9][sprint9-shield]</a>
-
+<a href="#sprint-10">![Sprint10][sprint10-shield]</a>
 
 <a name="sprint-top"></a>
 ## Sprint Agenda
+
+<a name="sprint-10"></a>
+### Sprint10: 31-Oct-22 to 04-Nov-22
+* Team works on the individual topics assigned for the Workshop2.
+* Prepare a presentation on the topics learned for Workshop 2.
+* Add Date & Time picker for the Date-Time fields.
 
 <a name="sprint-9"></a>
 ### Sprint9: 17-Oct-22 to 28-Oct-22
 * Finish event and detail event page with all CRUD operations for Events.
 * Create 2 new activities View and Update activity to handle the CRUD operations
 * Add feature for admin to approve the event.
-
-
 
 | **Action Item**                                                           | **Assigned To**                                                  | **Due Date**       |
 | ------------------------------------------------------------------------- | ---------------------------------------------------------------- | ------------------ |
@@ -177,4 +181,5 @@ Supervisor:
 [sprint7-shield]: https://img.shields.io/badge/7-green
 [sprint8-shield]: https://img.shields.io/badge/8-green
 [sprint9-shield]: https://img.shields.io/badge/9-green
+[sprint10-shield]: https://img.shields.io/badge/10-green
 
