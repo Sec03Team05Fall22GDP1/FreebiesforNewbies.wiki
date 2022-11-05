@@ -27,8 +27,13 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
-This app helps International Students to register themselves as users or local guides and get access to all the events(cultural, sports and food) that are free of cost, find nearby free stuff.
-Helps users to find below in their locality.
+This app helps International Students to register themselves as users or local guides and get access to all the events(cultural, sports and food) that are free of cost, find nearby free stuff. Helps users to find below in their locality.
+
+Software requirements: 
+* Android Studio
+* Java
+* xml
+* Database(Back4App for Authentication and user information storage) 
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
