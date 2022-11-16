@@ -23,6 +23,8 @@
 <a href="#sprint-8">![Sprint8][sprint8-shield]</a>
 <a href="#sprint-9">![Sprint9][sprint9-shield]</a>
 <a href="#sprint-10">![Sprint10][sprint10-shield]</a>
+<a href="#sprint-11">![Sprint11][sprint11-shield]</a>
+<a href="#sprint-12">![Sprint11][sprint11-shield]</a>
 
 <!-- ABOUT THE PROJECT -->
 ## About The Project
@@ -39,6 +41,12 @@ Software requirements:
 
 <a name="sprint-top"></a>
 ## Sprint Agenda
+
+<a name="sprint-12"></a>
+### Sprint12: 14-Nov-22 to 18-Nov-22
+* Work on UI design of Items homepage and items create pages.
+* Work on minor enhancement like date search and event search functionality.
+* Work on object creation for items in database and build queries for the same.
 
 <a name="sprint-10"></a>
 ### Sprint10: 31-Oct-22 to 04-Nov-22
@@ -189,4 +197,5 @@ Supervisor:
 [sprint8-shield]: https://img.shields.io/badge/8-green
 [sprint9-shield]: https://img.shields.io/badge/9-green
 [sprint10-shield]: https://img.shields.io/badge/10-green
-
+[sprint11-shield]: https://img.shields.io/badge/11-green
+[sprint12-shield]: https://img.shields.io/badge/12-green
