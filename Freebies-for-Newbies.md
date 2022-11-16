@@ -24,7 +24,7 @@
 <a href="#sprint-9">![Sprint9][sprint9-shield]</a>
 <a href="#sprint-10">![Sprint10][sprint10-shield]</a>
 <a href="#sprint-11">![Sprint11][sprint11-shield]</a>
-<a href="#sprint-12">![Sprint11][sprint11-shield]</a>
+<a href="#sprint-12">![Sprint12][sprint12-shield]</a>
 
 <!-- ABOUT THE PROJECT -->
 ## About The Project
